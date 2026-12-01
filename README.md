@@ -1,3 +1,8 @@
+<!-- project-header: one-line summary used by D:\INDEX.md -->
+> **neetcode-submissions** — My NeetCode.io problem submissions
+>
+> **Stack:** Python · **Status:** active · **Repo:** [github.com/Fletch235/neetcode-submissions](https://github.com/Fletch235/neetcode-submissions)
+
 # NeetCode Solutions — @Fletch235
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
